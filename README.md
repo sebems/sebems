@@ -9,8 +9,8 @@
 - An avid fan of souls-like and rogue-like games like Hollow Knight, Black Myth Wukong, and Nine Sols...*I'm...I'm not okay...*😅
 
 ### Currently Working On
-- ![Knowledge and Understanding Core Dashboard](https://github.com/sebems/final_project_26)
-- ![Calvin Transfer Site](https://github.com/sebems/calvin_transfer_tool)
+- [Knowledge and Understanding Core Dashboard](https://github.com/sebems/final_project_26){:target="_blank"}
+- [Calvin Transfer Site](https://github.com/sebems/calvin_transfer_tool){:target="_blank"}
 
 ### My Interests
 
@@ -32,8 +32,8 @@
   + ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ### How to Summon Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sean-ebenmelu/)
-[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://www.artstation.com/avaruto)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sean-ebenmelu/){:target="_blank"}
+[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white)](https://www.artstation.com/avaruto){:target="_blank"}
 
 ![Scar GIF](https://media.giphy.com/media/2OQaVMYGXfo2I/giphy.gif)
 
