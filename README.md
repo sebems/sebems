@@ -11,11 +11,16 @@
 ### Currently Working On
 - [Knowledge and Understanding Core Dashboard](https://github.com/sebems/final_project_26)
 - [Calvin Transfer Site](https://github.com/sebems/calvin_transfer_tool)
-### My Interests
 
+### My Interests
 - Workato Integration Design & Maintenance
 - Data Lineage Mapping—so just doing exploratory analysis on a data's origin and destination
-- 2D/3D Animation and Drawing
+- Hobbies...
+    - Adulting (*not yet a master*)
+    - 2D/3D Drawing and Animation / [Making Art](https://avaruto.artstation.com/)
+    - Watching [Anime](https://github.com/sebems/sebems/blob/main/AnimeList.md)
+    - [Reading](reading_bucket_list.md) (*once every blue moon*)
+    - see [bucket list](bucket_list.md)
 
 ### Tech Stack
 
@@ -29,6 +34,8 @@
   + ![Workato](https://img.shields.io/badge/Workato-67C2B6?style=flat&logo=workato&logoColor=white)
   + ![SailPoint](https://img.shields.io/badge/SailPoint-0033A1?style=flat&logo=sailpoint&logoColor=white)
   + ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+  + ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white)
+  + ![Krita](https://img.shields.io/badge/Krita-3BABFF?style=flat&logo=krita&logoColor=white)
 
 ### How to Summon Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sean-ebenmelu/)
