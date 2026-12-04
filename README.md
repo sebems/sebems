@@ -4,7 +4,7 @@
 ---
 ### About Me
 <p align="center">
-  <img src="https://i.imgur.com/3tZGcbh.gif" alt="be_prepared"/>
+  <img src="https://giphy.com/embed/2OQaVMYGXfo2I" alt="be_prepared"/>
 </p>
 
 <!--
